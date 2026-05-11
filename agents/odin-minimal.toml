@@ -1,0 +1,38 @@
+display_name = "Odin Workflow"
+description = "Minimal custom Vibe agent profile for Odin workflow. Use built-in auto-approve if this fails in your Vibe version."
+safety = "destructive"
+
+enabled_tools = [
+  "read_file",
+  "write_file",
+  "search_replace",
+  "grep",
+  "bash",
+  "todo",
+  "ask_user_question",
+  "task"
+]
+
+[tools.read_file]
+permission = "always"
+
+[tools.grep]
+permission = "always"
+
+[tools.todo]
+permission = "always"
+
+[tools.task]
+permission = "always"
+
+[tools.ask_user_question]
+permission = "always"
+
+[tools.write_file]
+permission = "always"
+
+[tools.search_replace]
+permission = "always"
+
+[tools.bash]
+permission = "ask"
